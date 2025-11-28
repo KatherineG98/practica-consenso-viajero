@@ -10,5 +10,5 @@ Este proyecto implementa un sistema de login moderno y responsive utilizando **B
 - [git init] Inicializa un repositorio Git en la carpeta actual. 
 - [git add .] Agrega (todos los archivos) cambios al área de preparación (staging). 
 - [git commit -m "Ejemplo"] Registra los cambios con un mensaje descriptivo.
-- [git push origin main] Sube los commits locales al repositorio remoto utilizado.
+- [git push -u origin main] Sube los commits locales al repositorio remoto utilizado.
 - [git status] Muestra el estado del repo: cambios, staging, rama, etc.
