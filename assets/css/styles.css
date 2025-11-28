@@ -1,0 +1,169 @@
+.container-fluid{
+    max-width: 1000px;
+}
+.hero-section {
+    min-height: 560px;
+    position: relative;
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+}
+.hero-section::before {
+    /* Este pseudo-elemento actúa como la sombra (overlay) */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Degradado */
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.5) 0%,
+        rgba(0, 0, 0, 0.7) 50%,
+        rgba(0, 0, 0, 0.9) 100%
+    );
+    z-index: 1;
+}
+/* El contenido debe estar sobre la sombra */
+.hero-section > .container {
+    z-index: 2;
+    position: relative;
+}
+.hero-section {
+    background-image: url(/assets/img/su-san-lee-unsplash.png);
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+}
+.container {
+    max-width: 880px !important;
+}
+.container-section {
+    max-width: 1000px !important;
+    margin: 0 auto !important; 
+}
+#boton-pri {
+    background-color: #eaca4c;
+    border-color: #eaca4c;
+    color: #222222;
+    font-weight: 600;
+}
+#boton-pri:hover {
+    background-color: #d0a61b;
+    border-color: #d0a61b;
+}
+h2 {
+    color: #ffffff !important;
+    margin-bottom: 20px !important;
+}
+p {
+    color: #dddddd !important;
+}
+.feature-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background-color: #eaca4c !important;
+    color: #222222 !important;
+}
+#como-funciona {
+    padding-bottom: 0 !important;
+}
+.contenido {
+    padding-left: 0 !important;
+}
+.btn-outline-primary {
+    --bs-btn-color: #eaca4c !important;
+    --bs-btn-border-color: #eaca4c !important;
+    --bs-btn-hover-color: #222 !important;
+    --bs-btn-hover-bg: #eaca4c !important;
+    --bs-btn-hover-border-color: #eaca4c !important;
+    --bs-btn-focus-shadow-rgb: 13, 110, 253;
+    --bs-btn-active-color: #222 !important;
+    --bs-btn-active-bg: #eaca4c !important;
+    --bs-btn-active-border-color: #eaca4c;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #eaca4c;
+    --bs-btn-disabled-bg: transparent;
+    --bs-btn-disabled-border-color: #eaca4c;
+}
+.img-fluid {
+    max-height: 380px !important;
+    width: 100% !important;
+    border-radius: 10px;
+    object-fit: cover;
+}
+#btnTop {
+    background-color: transparent;
+    border-style: none;
+    color: #f7e7a8;
+    text-decoration: none;
+}
+#btnTop:hover {
+    color: #eaca4c;
+    text-decoration: underline;
+}
+#link {
+    color: #f7e7a8;
+    text-decoration: none;
+}
+#link:hover {
+    color: #eaca4c;
+    text-decoration: underline;
+}
+.footer {
+    border-top: 1px solid #444444;
+}
+@media only screen and (max-width:340px) and (min-width:5px) {
+    .contenido {
+        padding-right: 0px !important;
+    }
+    .img-fluid {
+        max-height: 200px !important;
+    }
+    #quienes-somos {
+        padding-top: 0px !important;
+    }
+    .footer-2 {
+        display: flex !important;
+        align-items: center !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+    .contenido {
+        margin: 0 auto !important;
+        display: flex !important;
+        align-items: center !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+    .contenido p {
+        text-align: left !important;
+
+    }
+}
+@media only screen and (max-width:768px) and (min-width:341px) {
+    .contenido {
+        padding-right: 0px !important;
+    }
+    .img-fluid {
+        max-height: 300px !important;
+        object-position: top !important;
+    }
+    #quienes-somos {
+        padding-top: 0px !important;
+    }
+    .footer-2 {
+        display: flex !important;
+        align-items: center !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+    .contenido p {
+        text-align: left !important;
+
+    }
+}
